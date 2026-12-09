@@ -11,5 +11,5 @@ Reference snippets that show how each adapter plugs into
 They are illustrative, not runnable: the credentials are placeholders, and each
 file starts with `@ts-nocheck` so the workspace typecheck ignores it.
 
-For detailed, runnable SDK examples, see
-[`synqronlabs/corbie-js`](https://github.com/synqronlabs/corbie-js/tree/main/examples).
+For detailed, runnable examples of the SDK and the plugins, see
+[`synqronlabs/corbie-examples`](https://github.com/synqronlabs/corbie-examples).

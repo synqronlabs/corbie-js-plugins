@@ -48,8 +48,8 @@ await client.send(
 ## Examples
 
 Reference snippets for every adapter live in [`examples/`](./examples). For
-detailed, runnable SDK examples, see
-[`synqronlabs/corbie-js`](https://github.com/synqronlabs/corbie-js/tree/main/examples).
+detailed, runnable examples of the SDK and the plugins, see
+[`synqronlabs/corbie-examples`](https://github.com/synqronlabs/corbie-examples).
 
 ## Development
 
