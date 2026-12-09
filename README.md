@@ -1,26 +1,26 @@
-# mxRaven JS Plugins
+# Corbie JS Plugins
 
-Official plugins for the [`@mxraven/mail`](https://github.com/synqronlabs/mxraven-js)
+Official plugins for the [`@corbie-js/mail`](https://github.com/synqronlabs/corbie-js)
 TypeScript SDK. Each package adapts a template engine to the SDK's generic
 `TemplateRenderer` contract.
 
 ## Packages
 
-| Package               | Engine                          | Status    |
-| --------------------- | ------------------------------- | --------- |
-| `@mxraven/react`      | React via `@react-email/render` | available |
-| `@mxraven/vue`        | Vue via `@vue-email/render`     | available |
-| `@mxraven/handlebars` | Handlebars                      | available |
-| `@mxraven/mjml`       | MJML                            | planned   |
-| `@mxraven/pug`        | Pug                             | planned   |
+| Package                 | Engine                          | Status    |
+| ----------------------- | ------------------------------- | --------- |
+| `@corbie-js/react`      | React via `@react-email/render` | available |
+| `@corbie-js/vue`        | Vue via `@vue-email/render`     | available |
+| `@corbie-js/handlebars` | Handlebars                      | available |
+| `@corbie-js/mjml`       | MJML                            | planned   |
+| `@corbie-js/pug`        | Pug                             | planned   |
 
 ## Contract
 
 A plugin exports a factory that returns a `TemplateRenderer` from
-`@mxraven/mail`:
+`@corbie-js/mail`:
 
 ```ts
-import type { TemplateRenderer } from "@mxraven/mail";
+import type { TemplateRenderer } from "@corbie-js/mail";
 
 export function react(): TemplateRenderer<ReactElement> {
   return {
@@ -34,7 +34,7 @@ export function react(): TemplateRenderer<ReactElement> {
 Usage in an application:
 
 ```ts
-import { react } from "@mxraven/react";
+import { react } from "@corbie-js/react";
 
 await client.send(
   new Message()
@@ -48,12 +48,12 @@ await client.send(
 ## Examples
 
 Reference snippets for every adapter live in [`examples/`](./examples). For
-detailed, runnable examples of the SDK and the plugins, see
-[`synqronlabs/mxraven-examples`](https://github.com/synqronlabs/mxraven-examples).
+detailed, runnable SDK examples, see
+[`synqronlabs/corbie-js`](https://github.com/synqronlabs/corbie-js/tree/main/examples).
 
 ## Development
 
-Requires `@mxraven/mail@0.2.2` or later.
+Requires `@corbie-js/mail@2.0.0` or later.
 
 ```sh
 pnpm install
@@ -64,9 +64,9 @@ pnpm run check   # format, lint, typecheck, test, build
 
 ```
 packages/
-  react/       @mxraven/react
-  vue/         @mxraven/vue
-  handlebars/  @mxraven/handlebars
+  react/       @corbie-js/react
+  vue/         @corbie-js/vue
+  handlebars/  @corbie-js/handlebars
 ```
 
 ## License

@@ -1,6 +1,6 @@
-# @mxraven/react
+# @corbie-js/react
 
-React template renderer for [`@mxraven/mail`](https://github.com/synqronlabs/mxraven-js).
+React template renderer for [`@corbie-js/mail`](https://github.com/synqronlabs/corbie-js).
 It turns a React element into HTML and a plain-text alternative with
 [`@react-email/render`](https://react.email), so the core SDK stays free of
 templating dependencies.
@@ -8,7 +8,7 @@ templating dependencies.
 ## Install
 
 ```sh
-pnpm add @mxraven/react @mxraven/mail
+pnpm add @corbie-js/react @corbie-js/mail
 ```
 
 `react` and `react-dom` (`^18 || ^19`) are peer dependencies and must be
@@ -17,24 +17,24 @@ provided by your application.
 ## Usage
 
 ```tsx
-import { Client, Message } from "@mxraven/mail";
-import { react } from "@mxraven/react";
+import { Client, Message } from "@corbie-js/mail";
+import { react } from "@corbie-js/react";
 
 function Welcome({ firstName }: { readonly firstName: string }) {
   return (
     <html>
       <body>
         <h1>{`Welcome, ${firstName}!`}</h1>
-        <p>Thanks for signing up for mxRaven.</p>
+        <p>Thanks for signing up for Corbie.</p>
       </body>
     </html>
   );
 }
 
 const client = new Client({
-  host: "smtp.mxraven.com",
-  username: process.env.MXRAVEN_USERNAME!,
-  secret: process.env.MXRAVEN_SECRET!,
+  host: "smtp.corbie.mx",
+  username: process.env.CORBIE_USERNAME!,
+  secret: process.env.CORBIE_SECRET!,
 });
 
 await client.send(
@@ -68,7 +68,7 @@ When both bodies are present, `Message` sends the mail as
 ## Requirements
 
 - Node.js `>=20.19.0`
-- `@mxraven/mail` `>=0.2.2 <1`
+- `@corbie-js/mail` `>=2.0.0 <3`
 - `react` and `react-dom` `^18 || ^19`
 
 ## License

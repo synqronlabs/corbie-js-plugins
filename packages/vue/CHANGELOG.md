@@ -1,4 +1,4 @@
-# @mxraven/vue
+# @corbie-js/vue
 
 ## 0.0.1
 

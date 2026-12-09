@@ -1,22 +1,22 @@
 {
-  "name": "@mxraven/react",
+  "name": "@corbie-js/react",
   "version": "0.0.1",
-  "description": "React template renderer plugin for @mxraven/mail.",
+  "description": "React template renderer plugin for @corbie-js/mail.",
   "keywords": [
+    "corbie",
     "email",
-    "mxraven",
     "react",
     "template"
   ],
-  "homepage": "https://github.com/synqronlabs/mxraven-js-plugins",
+  "homepage": "https://github.com/synqronlabs/corbie-js-plugins",
   "bugs": {
-    "url": "https://github.com/synqronlabs/mxraven-js-plugins/issues"
+    "url": "https://github.com/synqronlabs/corbie-js-plugins/issues"
   },
   "license": "Apache-2.0",
   "author": "SynqronLabs Private Limited",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/synqronlabs/mxraven-js-plugins.git",
+    "url": "git+https://github.com/synqronlabs/corbie-js-plugins.git",
     "directory": "packages/react"
   },
   "files": [
@@ -52,13 +52,13 @@
     "@react-email/render": "^2.1.0"
   },
   "devDependencies": {
-    "@mxraven/mail": "^0.2.2",
+    "@corbie-js/mail": "^2.0.0",
     "@types/react": "^19.3.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
   "peerDependencies": {
-    "@mxraven/mail": ">=0.2.1",
+    "@corbie-js/mail": ">=2.0.0 <3",
     "react": "^18 || ^19",
     "react-dom": "^18 || ^19"
   }

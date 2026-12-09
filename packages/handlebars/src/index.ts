@@ -1,4 +1,4 @@
-import type { TemplateRenderer } from "@mxraven/mail";
+import type { TemplateRenderer } from "@corbie-js/mail";
 import Handlebars from "handlebars";
 import { convert, type SelectorDefinition } from "html-to-text";
 

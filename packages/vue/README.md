@@ -1,6 +1,6 @@
-# @mxraven/vue
+# @corbie-js/vue
 
-Vue template renderer for [`@mxraven/mail`](https://github.com/synqronlabs/mxraven-js).
+Vue template renderer for [`@corbie-js/mail`](https://github.com/synqronlabs/corbie-js).
 It turns a Vue node into HTML and a plain-text alternative with
 [`@vue-email/render`](https://vue-email.com) and `html-to-text`, so the core
 SDK stays free of templating dependencies.
@@ -8,7 +8,7 @@ SDK stays free of templating dependencies.
 ## Install
 
 ```sh
-pnpm add @mxraven/vue @mxraven/mail
+pnpm add @corbie-js/vue @corbie-js/mail
 ```
 
 `vue` (`^3.5.0`) is a peer dependency and must be provided by your application.
@@ -16,8 +16,8 @@ pnpm add @mxraven/vue @mxraven/mail
 ## Usage
 
 ```ts
-import { Client, Message } from "@mxraven/mail";
-import { vue } from "@mxraven/vue";
+import { Client, Message } from "@corbie-js/mail";
+import { vue } from "@corbie-js/vue";
 import { defineComponent, h } from "vue";
 
 const Welcome = defineComponent({
@@ -28,9 +28,9 @@ const Welcome = defineComponent({
 });
 
 const client = new Client({
-  host: "smtp.mxraven.com",
-  username: process.env.MXRAVEN_USERNAME!,
-  secret: process.env.MXRAVEN_SECRET!,
+  host: "smtp.corbie.mx",
+  username: process.env.CORBIE_USERNAME!,
+  secret: process.env.CORBIE_SECRET!,
 });
 
 await client.send(
@@ -67,7 +67,7 @@ When both bodies are present, `Message` sends the mail as
 ## Requirements
 
 - Node.js `>=20.19.0`
-- `@mxraven/mail` `>=0.2.2 <1`
+- `@corbie-js/mail` `>=2.0.0 <3`
 - `vue` `^3.5.0`
 
 ## License

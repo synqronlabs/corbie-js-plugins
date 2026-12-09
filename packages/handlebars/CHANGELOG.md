@@ -1,4 +1,4 @@
-# @mxraven/handlebars
+# @corbie-js/handlebars
 
 ## 0.0.1
 

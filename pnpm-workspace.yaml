@@ -1,4 +1,4 @@
 packages:
   - "packages/*"
 minimumReleaseAgeExclude:
-  - "@mxraven/mail@0.2.2"
+  - "@corbie-js/mail@2.0.0"

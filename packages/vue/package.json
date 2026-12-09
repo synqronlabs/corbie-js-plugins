@@ -1,22 +1,22 @@
 {
-  "name": "@mxraven/vue",
+  "name": "@corbie-js/vue",
   "version": "0.0.1",
-  "description": "Vue template renderer plugin for @mxraven/mail.",
+  "description": "Vue template renderer plugin for @corbie-js/mail.",
   "keywords": [
+    "corbie",
     "email",
-    "mxraven",
     "template",
     "vue"
   ],
-  "homepage": "https://github.com/synqronlabs/mxraven-js-plugins",
+  "homepage": "https://github.com/synqronlabs/corbie-js-plugins",
   "bugs": {
-    "url": "https://github.com/synqronlabs/mxraven-js-plugins/issues"
+    "url": "https://github.com/synqronlabs/corbie-js-plugins/issues"
   },
   "license": "Apache-2.0",
   "author": "SynqronLabs Private Limited",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/synqronlabs/mxraven-js-plugins.git",
+    "url": "git+https://github.com/synqronlabs/corbie-js-plugins.git",
     "directory": "packages/vue"
   },
   "files": [
@@ -53,12 +53,12 @@
     "html-to-text": "^9.0.5"
   },
   "devDependencies": {
-    "@mxraven/mail": "^0.2.2",
+    "@corbie-js/mail": "^2.0.0",
     "@types/html-to-text": "^9.0.4",
     "vue": "^3.5.0"
   },
   "peerDependencies": {
-    "@mxraven/mail": ">=0.2.2 <1",
+    "@corbie-js/mail": ">=2.0.0 <3",
     "vue": "^3.5.0"
   }
 }

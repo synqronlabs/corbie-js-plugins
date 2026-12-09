@@ -1,4 +1,4 @@
-import type { TemplateRenderer } from "@mxraven/mail";
+import type { TemplateRenderer } from "@corbie-js/mail";
 import { render, toPlainText } from "@react-email/render";
 import type { ReactElement } from "react";
 

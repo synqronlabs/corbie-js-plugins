@@ -1,4 +1,4 @@
-import { Message } from "@mxraven/mail";
+import { Message } from "@corbie-js/mail";
 import { describe, expect, it } from "vitest";
 
 import { handlebars } from "./index.js";
@@ -12,7 +12,7 @@ async function resolve(message: Message): Promise<BuiltMessage> {
   return await (message as unknown as { resolve(): Promise<BuiltMessage> }).resolve();
 }
 
-describe("@mxraven/handlebars", () => {
+describe("@corbie-js/handlebars", () => {
   it("renders a template with data to HTML and a plain-text alternative", async () => {
     const rendered = await handlebars().render({
       source: "<p>Hello {{firstName}}</p>",

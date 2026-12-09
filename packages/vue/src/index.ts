@@ -1,4 +1,4 @@
-import type { TemplateRenderer } from "@mxraven/mail";
+import type { TemplateRenderer } from "@corbie-js/mail";
 import { plainTextSelectors, render } from "@vue-email/render";
 import { convert } from "html-to-text";
 import { defineComponent, type VNode } from "vue";

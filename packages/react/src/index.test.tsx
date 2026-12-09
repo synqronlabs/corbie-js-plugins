@@ -1,4 +1,4 @@
-import { Message } from "@mxraven/mail";
+import { Message } from "@corbie-js/mail";
 import { describe, expect, it } from "vitest";
 
 import { react } from "./index.js";
@@ -20,7 +20,7 @@ async function resolve(message: Message): Promise<BuiltMessage> {
   return await (message as unknown as { resolve(): Promise<BuiltMessage> }).resolve();
 }
 
-describe("@mxraven/react", () => {
+describe("@corbie-js/react", () => {
   it("renders a React element to HTML and a plain-text alternative", async () => {
     const rendered = await react().render(<Welcome firstName="Ada" />);
 

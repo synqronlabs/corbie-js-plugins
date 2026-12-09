@@ -1,26 +1,26 @@
-# @mxraven/handlebars
+# @corbie-js/handlebars
 
 Handlebars template renderer for
-[`@mxraven/mail`](https://github.com/synqronlabs/mxraven-js). It turns a
+[`@corbie-js/mail`](https://github.com/synqronlabs/corbie-js). It turns a
 Handlebars template and its data into HTML and a plain-text alternative with
 [`handlebars`](https://handlebarsjs.com) and `html-to-text`.
 
 ## Install
 
 ```sh
-pnpm add @mxraven/handlebars @mxraven/mail
+pnpm add @corbie-js/handlebars @corbie-js/mail
 ```
 
 ## Usage
 
 ```ts
-import { Client, Message } from "@mxraven/mail";
-import { handlebars } from "@mxraven/handlebars";
+import { Client, Message } from "@corbie-js/mail";
+import { handlebars } from "@corbie-js/handlebars";
 
 const client = new Client({
-  host: "smtp.mxraven.com",
-  username: process.env.MXRAVEN_USERNAME!,
-  secret: process.env.MXRAVEN_SECRET!,
+  host: "smtp.corbie.mx",
+  username: process.env.CORBIE_USERNAME!,
+  secret: process.env.CORBIE_SECRET!,
 });
 
 await client.send(
@@ -68,7 +68,7 @@ When both bodies are present, `Message` sends the mail as
 ## Requirements
 
 - Node.js `>=20.19.0`
-- `@mxraven/mail` `>=0.2.2 <1`
+- `@corbie-js/mail` `>=2.0.0 <3`
 
 ## License
 

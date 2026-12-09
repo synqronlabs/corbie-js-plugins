@@ -1,7 +1,7 @@
 {
-  "name": "mxraven-js-plugins",
+  "name": "corbie-js-plugins",
   "private": true,
-  "description": "Official plugins for the mxRaven TypeScript SDK: template renderers for React, Vue, Pug, and more.",
+  "description": "Official plugins for the Corbie TypeScript SDK: template renderers for React, Vue, Pug, and more.",
   "license": "Apache-2.0",
   "author": "SynqronLabs Private Limited",
   "type": "module",

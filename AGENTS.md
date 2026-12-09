@@ -2,20 +2,20 @@
 
 ## Project
 
-`mxraven-js-plugins` is the plugin monorepo for the mxRaven TypeScript SDK. It
+`corbie-js-plugins` is the plugin monorepo for the Corbie TypeScript SDK. It
 publishes small adapter packages that implement the `TemplateRenderer` contract
-exported by `@mxraven/mail` (see `synqronlabs/mxraven-js`).
+exported by `@corbie-js/mail` (see `synqronlabs/corbie-js`).
 
 Each plugin turns an engine-specific input — a React element, a Vue node, a
 Handlebars template — into `{ html, text?, subject? }`. The core SDK and this
-repo are deliberately decoupled: plugins import only types from `@mxraven/mail`,
+repo are deliberately decoupled: plugins import only types from `@corbie-js/mail`,
 so the core stays zero-dependency and can be released independently.
 
 ## Packages
 
-- `packages/react` → `@mxraven/react` (React via `@react-email/render`)
-- `packages/vue` → `@mxraven/vue` (Vue via `@vue-email/render`)
-- `packages/handlebars` → `@mxraven/handlebars` (Handlebars)
+- `packages/react` → `@corbie-js/react` (React via `@react-email/render`)
+- `packages/vue` → `@corbie-js/vue` (Vue via `@vue-email/render`)
+- `packages/handlebars` → `@corbie-js/handlebars` (Handlebars)
 
 `packages/react`, `packages/vue`, and `packages/handlebars` are implemented.
 The first task for any new adapter is to replace its throwing factory stub with
@@ -23,9 +23,9 @@ the real renderer implementation and add tests.
 
 ## Per-package conventions
 
-- Import core types type-only: `import type { TemplateRenderer } from "@mxraven/mail"`.
-- The contract ships in `@mxraven/mail@0.2.2`; the manifests target `^0.2.2`.
-- `@mxraven/mail` is a **peer dependency** with a broad range (`>=0.2.2 <1`) and a
+- Import core types type-only: `import type { TemplateRenderer } from "@corbie-js/mail"`.
+- The contract ships in `@corbie-js/mail@2.0.0`; the manifests target `^2.0.0`.
+- `@corbie-js/mail` is a **peer dependency** with a broad range (`>=2.0.0 <3`) and a
   concrete **dev dependency** for types, build, and tests.
 - Engine framework stays a peer so consumers never get duplicates:
   `react`/`react-dom`, `vue`.
@@ -39,7 +39,7 @@ the real renderer implementation and add tests.
 ## Plugin contract
 
 ```ts
-import type { TemplateRenderer } from "@mxraven/mail";
+import type { TemplateRenderer } from "@corbie-js/mail";
 
 export function react(): TemplateRenderer<ReactElement> {
   return {

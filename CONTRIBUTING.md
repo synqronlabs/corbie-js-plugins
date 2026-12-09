@@ -1,4 +1,4 @@
-# Contributing to mxRaven JS Plugins
+# Contributing to Corbie JS Plugins
 
 Thanks for taking the time to contribute. This guide covers how to report
 issues, propose changes, and get a pull request merged.
@@ -17,8 +17,8 @@ Please be respectful and constructive in issues, reviews, and discussions.
 Open an issue with enough detail to reproduce it:
 
 - What you expected to happen and what happened instead.
-- The affected package (`@mxraven/react`, `@mxraven/vue`, ...) and its version.
-- The `@mxraven/mail` version, the Node.js version, and the framework version.
+- The affected package (`@corbie-js/react`, `@corbie-js/vue`, ...) and its version.
+- The `@corbie-js/mail` version, the Node.js version, and the framework version.
 - A minimal snippet or steps to reproduce.
 - The full error output.
 
@@ -37,13 +37,13 @@ easier to review than broad ones.
 
 ### Repository layout
 
-| Path                   | Contents                           |
-| ---------------------- | ---------------------------------- |
-| `packages/react/`      | `@mxraven/react`: React adapter.   |
-| `packages/vue/`        | `@mxraven/vue`: Vue adapter.       |
-| `packages/handlebars/` | `@mxraven/handlebars`: Handlebars. |
-| `packages/*/src`       | Sources and co-located tests.      |
-| `packages/*/dist`      | Build output (not committed).      |
+| Path                   | Contents                             |
+| ---------------------- | ------------------------------------ |
+| `packages/react/`      | `@corbie-js/react`: React adapter.   |
+| `packages/vue/`        | `@corbie-js/vue`: Vue adapter.       |
+| `packages/handlebars/` | `@corbie-js/handlebars`: Handlebars. |
+| `packages/*/src`       | Sources and co-located tests.        |
+| `packages/*/dist`      | Build output (not committed).        |
 
 ## Build and test
 
@@ -56,9 +56,9 @@ pnpm run test    # vitest across packages
 ## Adding a template engine
 
 Each adapter is a factory that returns a `TemplateRenderer` from
-`@mxraven/mail`:
+`@corbie-js/mail`:
 
-- Keep `@mxraven/mail` type-only: peer dependency plus a concrete dev
+- Keep `@corbie-js/mail` type-only: peer dependency plus a concrete dev
   dependency.
 - Keep the engine framework (`react`/`react-dom`, `vue`, ...) a peer so
   consumers never get duplicates.

@@ -1,4 +1,4 @@
-# @mxraven/react
+# @corbie-js/react
 
 ## 0.0.1
 

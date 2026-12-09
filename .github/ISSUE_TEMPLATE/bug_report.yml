@@ -11,15 +11,15 @@ body:
     attributes:
       label: Package
       description: Which package is affected?
-      placeholder: "@mxraven/react"
+      placeholder: "@corbie-js/react"
     validations:
       required: true
   - type: input
     id: versions
     attributes:
       label: Versions
-      description: Package version, @mxraven/mail version, Node.js version, and framework version.
-      placeholder: "@mxraven/react 0.0.1, @mxraven/mail 0.2.3, Node 22, React 19"
+      description: Package version, @corbie-js/mail version, Node.js version, and framework version.
+      placeholder: "@corbie-js/react 0.0.1, @corbie-js/mail 2.0.0, Node 22, React 19"
     validations:
       required: true
   - type: textarea
