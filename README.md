@@ -1,5 +1,11 @@
 # Corbie JS Plugins
 
+[![NPM](https://img.shields.io/npm/v/@corbie-js/react?label=NPM&color=007ec6&style=for-the-badge)](https://www.npmjs.com/package/@corbie-js/react)
+[![CI](https://img.shields.io/github/actions/workflow/status/synqronlabs/corbie-js-plugins/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/synqronlabs/corbie-js-plugins/actions/workflows/ci.yml)
+[![DOCS](https://img.shields.io/badge/DOCS-API%20REFERENCE-007ec6?style=for-the-badge)](https://synqronlabs.github.io/corbie-js/)
+[![LICENSE](https://img.shields.io/badge/LICENSE-APACHE%202.0-007ec6?style=for-the-badge)](./LICENSE)
+[![NODE](https://img.shields.io/node/v/@corbie-js/mail?label=NODE&color=fe7d37&style=for-the-badge)](https://nodejs.org)
+
 Official plugins for the [`@corbie-js/mail`](https://github.com/synqronlabs/corbie-js)
 TypeScript SDK. Each package adapts a template engine to the SDK's generic
 `TemplateRenderer` contract.
@@ -53,7 +59,7 @@ detailed, runnable examples of the SDK and the plugins, see
 
 ## Development
 
-Requires `@corbie-js/mail@2.0.0` or later.
+Requires `@corbie-js/mail` 2.x (`>=2.0.0 <3`).
 
 ```sh
 pnpm install
